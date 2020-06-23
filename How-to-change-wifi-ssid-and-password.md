@@ -1,6 +1,6 @@
 ### happy box default ssid is **HappyBox_XXXX** , default password is **goodlife**
 
-1. Login router's admin page http://192.168.88.1, username: root, password: admin
+1. Login router's admin page http://192.168.8.1, username: root, password: admin
 
 ![](https://raw.githubusercontent.com/happy-box-guide/how-use/master/00.jpg)
 
