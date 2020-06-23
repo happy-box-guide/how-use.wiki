@@ -1,1 +1,2 @@
-### happy box default ssid is **HappyBox_XXXX** _XXXX is last mac address_
+## happy box default ssid is **HappyBox_XXXX** , default password is **goodlife**
+
