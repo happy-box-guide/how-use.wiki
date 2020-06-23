@@ -4,3 +4,8 @@
 
 2. Top memu > Network > Wireless
 
+![](https://raw.githubusercontent.com/happy-box-guide/how-use/master/01.jpg)
+
+![](https://raw.githubusercontent.com/happy-box-guide/how-use/master/02.jpg)
+
+![](https://raw.githubusercontent.com/happy-box-guide/how-use/master/03.jpg)
